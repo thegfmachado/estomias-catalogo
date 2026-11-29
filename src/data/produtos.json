@@ -1,0 +1,915 @@
+[
+  {
+    "id": "placa-p-ostomia-new-image-base-adesiva-ceraplus-11204",
+    "categoria": "duas-pecas",
+    "nome": "Placa P/ Ostomia New Image Base Adesiva Ceraplus Plana",
+    "tipo": "Placa plana",
+    "indicacoes": [
+      "Pessoas com colostomia, ileostomia ou urostomia.",
+      "Estomas protrusos, com boa exteriorização.",
+      "Abdome com superfície regular, sem necessidade de convexidade.",
+      "Indicada para proteção da pele periestomal, inclusive pele fragilizada, devido à presença de ceramidas.",
+      "Compatível com bolsas de duas peças New Image™ (mesmo tamanho de flange)."
+    ],
+    "caracteristicas": [
+      "Barreira de pele (uso estendido) CeraPlus™, plana",
+      "Sem borda adesiva",
+      "Não produzida com látex de borracha natural; livre de ftalatos",
+      "Não é necessário uso de Cavilon devido presença da Ceraplus (Ceramida – componente natural que ajuda a diminuir a perda de água transepidérmica da pele danificada ou corrompida)."
+    ],
+    "tamanho": "70mm",
+    "recorte": "até 57mm",
+    "marca": "Hollister",
+    "referencia": "11204",
+    "tasy": "497934",
+    "kit": {
+      "placa": "497934",
+      "bolsaIntestinal": "81623"
+    },
+    "imagens": [
+      "/produtos/placa-p-ostomia-new-image-base-adesiva-ceraplus-11204-1.png",
+      "/produtos/placa-p-ostomia-new-image-base-adesiva-ceraplus-11204-2.png"
+    ],
+    "componente": "placa",
+    "base": "plana",
+    "efluente": [
+      "intestinal",
+      "urinaria"
+    ],
+    "flange": 70
+  },
+  {
+    "id": "placa-p-ostomia-new-image-base-adesiva-ceraplus-11404",
+    "categoria": "duas-pecas",
+    "nome": "Placa P/ Ostomia New Image Base Adesiva Ceraplus Convexa",
+    "tipo": "Placa convexa",
+    "indicacoes": [
+      "Pessoas com colostomia, ileostomia ou urostomia.",
+      "Estomas planos, retraídos ou pouco protrusos.",
+      "Estomas localizados em dobras cutâneas.",
+      "Abdome com irregularidades, pregas ou flacidez.",
+      "Auxilia na protrusão do estoma e melhora a adaptação e vedação da barreira.",
+      "Contém ceramidas, que ajudam a proteger a hidratação natural da pele periestomal.",
+      "Compatível com bolsas New Image™ de duas peças (mesmo tamanho de flange)."
+    ],
+    "caracteristicas": [
+      "Barreira de pele (uso estendido) CeraPlus™, plana",
+      "Sem borda adesiva",
+      "Não produzida com látex de borracha natural; livre de ftalatos",
+      "Não é necessário uso de Cavilon devido presença da Ceraplus (Ceramida – componente natural que ajuda a diminuir a perda de água transepidérmica da pele danificada ou corrompida)."
+    ],
+    "tamanho": "70mm",
+    "recorte": "até 51mm",
+    "marca": "Hollister",
+    "referencia": "11404",
+    "tasy": "461796",
+    "kit": {
+      "placa": "461796",
+      "bolsaIntestinal": "81623"
+    },
+    "imagens": [
+      "/produtos/placa-p-ostomia-new-image-base-adesiva-ceraplus-11404-1.png",
+      "/produtos/placa-p-ostomia-new-image-base-adesiva-ceraplus-11404-2.png"
+    ],
+    "componente": "placa",
+    "base": "convexa",
+    "efluente": [
+      "intestinal",
+      "urinaria"
+    ],
+    "flange": 70
+  },
+  {
+    "id": "bolsa-ostomia-70mm-18194",
+    "categoria": "duas-pecas",
+    "nome": "Bolsa Ostomia 70mm",
+    "tipo": "Bolsa intestinal",
+    "indicacoes": [
+      "Coleta de efluentes de colostomias e ileostomias.",
+      "Compatível com placas de duas peças com flange de 70 mm.",
+      "Permite substituir a bolsa sem remover a placa adesiva da pele."
+    ],
+    "caracteristicas": [
+      "Filtro AF300™ integrado para controle de gases e odores.",
+      "Fechamento plástico Lock 'n Roll™.",
+      "Disponível nas versões opaca e transparente.",
+      "Filme de 4 camadas: silencioso e antiodor.",
+      "Compatível com barreiras New Image™ de duas peças (mesmo flange).",
+      "Suporte para cinto.",
+      "Revestimento em TNT.",
+      "Livre de látex natural."
+    ],
+    "tamanho": null,
+    "recorte": null,
+    "marca": "Hollister",
+    "referencia": "18194",
+    "tasy": "81623",
+    "kit": null,
+    "imagens": [
+      "/produtos/bolsa-ostomia-70mm-18194-1.png"
+    ],
+    "componente": "bolsa",
+    "base": null,
+    "efluente": [
+      "intestinal"
+    ],
+    "flange": 70
+  },
+  {
+    "id": "placa-p-ostomia-new-image-ceraplus-plana-57mm-11203",
+    "categoria": "duas-pecas",
+    "nome": "Placa P/ Ostomia New Image Ceraplus Plana 57mm",
+    "tipo": "Placa plana",
+    "indicacoes": [
+      "Pessoas com colostomia, ileostomia ou urostomia.",
+      "Estomas protrusos, com boa exteriorização.",
+      "Abdome com superfície regular, sem necessidade de convexidade.",
+      "Indicada para proteção da pele periestomal, inclusive pele fragilizada, devido à presença de ceramidas.",
+      "Compatível com bolsas de duas peças New Image™ (mesmo tamanho de flange)."
+    ],
+    "caracteristicas": [
+      "Barreira de pele (uso estendido) CeraPlus™, plana",
+      "Sem borda adesiva",
+      "Não produzida com látex de borracha natural; livre de ftalatos",
+      "Não é necessário uso de Cavilon devido presença da Ceraplus (Ceramida – componente natural que ajuda a diminuir a perda de água transepidérmica da pele danificada ou corrompida)."
+    ],
+    "tamanho": "57mm",
+    "recorte": "até 44mm",
+    "marca": "Hollister",
+    "referencia": "11203",
+    "tasy": "497933",
+    "kit": {
+      "placa": "497933",
+      "bolsaIntestinal": "81617",
+      "bolsaUrinaria": "339203"
+    },
+    "imagens": [
+      "/produtos/placa-p-ostomia-new-image-ceraplus-plana-57mm-11203-1.png"
+    ],
+    "componente": "placa",
+    "base": "plana",
+    "efluente": [
+      "intestinal",
+      "urinaria"
+    ],
+    "flange": 57
+  },
+  {
+    "id": "placa-hollister-convexa-recortavel-ate-38mm-11403",
+    "categoria": "duas-pecas",
+    "nome": "Placa Hollister Convexa Recortável até 38mm",
+    "tipo": "Placa convexa",
+    "indicacoes": [
+      "Indicada para pessoas com colostomia, ileostomia ou urostomia.",
+      "Especialmente para estomas planos, retraídos ou localizados em dobras cutâneas.",
+      "Auxilia na protrusão do estoma e na prevenção de vazamentos.",
+      "Promove melhor adaptação e vedação do equipamento.",
+      "Recortável até 38 mm.",
+      "Indicada para sistema de duas peças New Image™."
+    ],
+    "caracteristicas": [
+      "Barreira de pele (uso estendido) CeraPlus™, convexa",
+      "Borda com adesivo hipoalergênico",
+      "Opções de barreira cutânea recortável sob medida e pré-dimensionada",
+      "Não produzida com látex de borracha natural; livre de ftalatos."
+    ],
+    "tamanho": "57mm",
+    "recorte": "até 38mm",
+    "marca": "Hollister",
+    "referencia": "11403",
+    "tasy": "81900",
+    "kit": {
+      "placa": "81900",
+      "bolsaIntestinal": "81617",
+      "bolsaUrinaria": "339203"
+    },
+    "imagens": [
+      "/produtos/placa-hollister-convexa-recortavel-ate-38mm-11403-1.png"
+    ],
+    "componente": "placa",
+    "base": "convexa",
+    "efluente": [
+      "intestinal",
+      "urinaria"
+    ],
+    "flange": 57
+  },
+  {
+    "id": "bolsa-ostomia-57mm-p-placa-11203-e-11403-18193",
+    "categoria": "duas-pecas",
+    "nome": "Bolsa Ostomia 57mm P/placa 11203 e 11403",
+    "tipo": "Bolsa intestinal",
+    "indicacoes": [
+      "Coleta de efluentes de colostomias e ileostomias.",
+      "Compatível com placas de duas peças com flange de 57 mm.",
+      "Permite substituir a bolsa sem remover a placa adesiva da pele."
+    ],
+    "caracteristicas": [
+      "Filtro AF300™ integrado para controle de gases e odores.",
+      "Fechamento plástico Lock 'n Roll™.",
+      "Disponível nas versões opaca e transparente.",
+      "Filme de 4 camadas: silencioso e antiodor.",
+      "Compatível com barreiras New Image™ de duas peças (mesmo flange).",
+      "Suporte para cinto.",
+      "Revestimento em TNT.",
+      "Livre de látex natural."
+    ],
+    "tamanho": "57mm",
+    "recorte": null,
+    "marca": "Hollister",
+    "referencia": "18193",
+    "tasy": "81617",
+    "kit": null,
+    "imagens": [
+      "/produtos/bolsa-ostomia-57mm-p-placa-11203-e-11403-18193-1.png"
+    ],
+    "componente": "bolsa",
+    "base": null,
+    "efluente": [
+      "intestinal"
+    ],
+    "flange": 57
+  },
+  {
+    "id": "bolsa-p-estomia-new-image-sistema-de-duas-pecas-18403",
+    "categoria": "duas-pecas",
+    "nome": "Bolsa P/estomia New Image Sistema de Duas Peças Transparente Flange 57mm",
+    "tipo": "Bolsa urinária",
+    "indicacoes": [
+      "Indicada para pessoas com urostomia",
+      "Coleta e armazena a urina eliminada pelo estoma",
+      "Permite o esvaziamento por válvula inferior",
+      "Possibilita conexão com coletor urinário de perna ou noturno",
+      "Possui sistema antirrefluxo que minimiza o retorno da urina."
+    ],
+    "caracteristicas": [
+      "Válvula de esvaziamento",
+      "Torneira com indicador de gotas.",
+      "Sistema antirrefluxo que evita o retorno da urina.",
+      "Suporte para cinto.",
+      "Disponível em versões transparente, ultraclara ou opaca.",
+      "Livre de látex natural."
+    ],
+    "tamanho": "57mm",
+    "recorte": null,
+    "marca": "Hollister",
+    "referencia": "18403",
+    "tasy": "339203",
+    "kit": null,
+    "imagens": [
+      "/produtos/bolsa-p-estomia-new-image-sistema-de-duas-pecas-18403-1.png"
+    ],
+    "componente": "bolsa",
+    "base": null,
+    "efluente": [
+      "urinaria"
+    ],
+    "flange": 57
+  },
+  {
+    "id": "placa-adesiva-para-sensura-mio-concave-10-65mm-18530",
+    "categoria": "duas-pecas",
+    "nome": "Placa Adesiva para Sensura Mio Concave 10-65mm para bolsa de estomia",
+    "tipo": "Placa côncava",
+    "indicacoes": [
+      "Estomias localizadas em regiões abdominais protuberantes ou abauladas.",
+      "Presença de hérnias paraestomais.",
+      "Abdômen com contornos irregulares ou curvos na região periestomal.",
+      "Regiões com saliências que dificultam a adaptação de placas convencionais.",
+      "Pacientes com dificuldade de obter boa aderência em áreas abauladas.",
+      "Situações em que as dobras e os vincos da placa comprometem a vedação.",
+      "Necessidade de melhor adaptação da barreira adesiva aos movimentos corporais."
+    ],
+    "caracteristicas": [
+      "Base adesiva côncava.",
+      "Recortável de 10 a 65 mm.",
+      "Aro de acoplamento de 70 mm.",
+      "Desenvolvida para acompanhar contornos abdominais externos (protuberantes)."
+    ],
+    "tamanho": "70mm",
+    "recorte": "10-65mm",
+    "marca": "Coloplast",
+    "referencia": "18530",
+    "tasy": "497439",
+    "kit": {
+      "placa": "497439",
+      "bolsaIntestinal": "497440",
+      "bolsaUrinaria": null
+    },
+    "imagens": [
+      "/produtos/placa-adesiva-para-sensura-mio-concave-10-65mm-18530-1.png",
+      "/produtos/placa-adesiva-para-sensura-mio-concave-10-65mm-18530-2.png"
+    ],
+    "componente": "placa",
+    "base": "concava",
+    "efluente": [
+      "intestinal"
+    ],
+    "flange": 70
+  },
+  {
+    "id": "bolsa-de-alta-drenagem-para-estomia-sensura-mio-11457",
+    "categoria": "duas-pecas",
+    "nome": "Bolsa de Alta Drenagem para estomia Sensura mio- 70mm Cinza- para placa 18530",
+    "tipo": "Bolsa intestinal",
+    "indicacoes": [
+      "Utilizada para coleta de efluentes intestinais.",
+      "Indicada para pacientes que necessitam de bolsa drenável, permitindo esvaziamento periódico.",
+      "Adequada para uso associado às bases adesivas SenSura® Mio Click de 70 mm."
+    ],
+    "caracteristicas": [
+      "Sistema de duas peças com acoplamento mecânico Click.",
+      "Encaixe com confirmação sonora (clique).",
+      "Modelo transparente, permitindo visualização do conteúdo e do estoma.",
+      "Capacidade Maxi (maior capacidade de armazenamento).",
+      "Bolsa drenável com fechamento em envelope e velcro reforçado.",
+      "Filtro circular completo para auxiliar na liberação de gases e redução de odores.",
+      "Estrutura flexível, que acompanha os movimentos corporais.",
+      "Compatível com bases adesivas SenSura® Mio Click com aro de 70 mm."
+    ],
+    "tamanho": "70mm",
+    "recorte": null,
+    "marca": "Coloplast",
+    "referencia": "11457",
+    "tasy": "497440",
+    "kit": null,
+    "imagens": [
+      "/produtos/bolsa-de-alta-drenagem-para-estomia-sensura-mio-11457-1.png"
+    ],
+    "componente": "bolsa",
+    "base": null,
+    "efluente": [
+      "intestinal"
+    ],
+    "flange": 70
+  },
+  {
+    "id": "placa-ostomia-60mm-para-bolsa-46669-13191",
+    "categoria": "duas-pecas",
+    "nome": "Placa Ostomia 60mm- para bolsa 46669",
+    "tipo": "Placa plana",
+    "indicacoes": [
+      "Indicada para pessoas com colostomia, ileostomia ou urostomia.",
+      "Utilizada em conjunto com bolsas coletoras da linha Alterna compatíveis com flange de 60 mm.",
+      "Indicada para usuários que necessitam de sistema de duas peças, permitindo a troca da bolsa sem remoção da placa.",
+      "Pode ser utilizada em diferentes formatos e tamanhos de estoma, respeitando o limite de recorte.",
+      "Indicada para proteção da pele periestomal e fixação segura do equipamento coletor."
+    ],
+    "caracteristicas": [
+      "Adesivo espiral LongWear, com capacidade de absorção da umidade.",
+      "Base plana e recortável.",
+      "Sistema mecânico de acoplamento com confirmação sonora (clique).",
+      "Permite rotação da bolsa antes do travamento definitivo.",
+      "Possui encaixe para cinto de ostomia.",
+      "Permite a troca da bolsa sem retirar a base adesiva.",
+      "Produto descartável, não estéril e de uso único."
+    ],
+    "tamanho": "60mm",
+    "recorte": "10-55mm",
+    "marca": "Coloplast",
+    "referencia": "13191",
+    "tasy": "81902",
+    "kit": {
+      "placa": "81902",
+      "bolsaIntestinal": "81621",
+      "bolsaUrinaria": null
+    },
+    "imagens": [
+      "/produtos/placa-ostomia-60mm-para-bolsa-46669-13191-1.png"
+    ],
+    "componente": "placa",
+    "base": "plana",
+    "efluente": [
+      "intestinal",
+      "urinaria"
+    ],
+    "flange": 60
+  },
+  {
+    "id": "placa-ostomia-convexa-60mm-recortavel-46769",
+    "categoria": "duas-pecas",
+    "nome": "Placa Ostomia Convexa 60mm Recortável",
+    "tipo": "Placa convexa",
+    "indicacoes": [
+      "Indicada para pessoas com estoma plano, ao nível da pele ou retraído.",
+      "Indicada para estomas localizados em dobras cutâneas profundas.",
+      "Indicada para regiões periestomais com cicatrizes ou irregularidades que dificultam a vedação.",
+      "Auxilia na protrusão do estoma, exercendo pressão sobre a região periestomal.",
+      "Indicada especialmente para ileostomias e urostomias com maior produção de efluentes, nas quais os adesivos convencionais apresentam desgaste precoce.",
+      "Indicada para situações de dificuldade de vedação e vazamentos recorrentes, após avaliação especializada."
+    ],
+    "caracteristicas": [
+      "Base adesiva convexa recortável.",
+      "Adesivo espiral Alterna, que combina diferentes materiais para favorecer a fixação e a proteção da pele.",
+      "Auxilia na absorção da umidade da pele periestomal.",
+      "Convexidade que exerce pressão moderada a alta sobre a região abdominal.",
+      "Sistema mecânico de acoplamento com confirmação sonora (clique).",
+      "Permite girar a bolsa antes do travamento definitivo.",
+      "Possibilita a troca da bolsa sem remover a base adesiva.",
+      "Compatível com bolsas Alterna de flange 60 mm."
+    ],
+    "tamanho": "60mm",
+    "recorte": "15-43mm",
+    "marca": "Coloplast",
+    "referencia": "46769",
+    "tasy": "81903",
+    "kit": {
+      "placa": "81903",
+      "bolsaIntestinal": "81621",
+      "bolsaUrinaria": null
+    },
+    "imagens": [
+      "/produtos/placa-ostomia-convexa-60mm-recortavel-46769-1.png"
+    ],
+    "componente": "placa",
+    "base": "convexa",
+    "efluente": [
+      "intestinal",
+      "urinaria"
+    ],
+    "flange": 60
+  },
+  {
+    "id": "bolsa-ostomia-60mm-cod-46669-1698-17625-para-13191",
+    "categoria": "duas-pecas",
+    "nome": "Bolsa Ostomia 60mm- cód. 46669/1698/17625 para placa 13191",
+    "tipo": "Bolsa intestinal",
+    "indicacoes": [
+      "Indicada para coleta de efluentes intestinais.",
+      "Adequada para pacientes que necessitam de esvaziamento periódico da bolsa.",
+      "Indicada para uso com bases adesivas Alterna compatíveis com flange de 60 mm.",
+      "Recomendada para situações em que há necessidade de maior capacidade de armazenamento de efluentes."
+    ],
+    "caracteristicas": [
+      "Sistema de acoplamento mecânico com confirmação sonora (clique).",
+      "Encaixe laranja para identificação e conexão à base adesiva.",
+      "Modelo transparente, permitindo visualização do conteúdo coletado.",
+      "Capacidade Maxi.",
+      "Sistema drenável, permitindo esvaziamento da bolsa.",
+      "Permite a troca da bolsa sem necessidade de remover a base adesiva.",
+      "Possibilita o posicionamento da bolsa antes do travamento definitivo.",
+      "Compatível com bases Alterna de flange 60 mm."
+    ],
+    "tamanho": "60mm",
+    "recorte": null,
+    "marca": "Coloplast",
+    "referencia": "13191",
+    "tasy": "81621",
+    "kit": null,
+    "imagens": [
+      "/produtos/bolsa-ostomia-60mm-cod-46669-1698-17625-para-13191-1.png"
+    ],
+    "componente": "bolsa",
+    "base": null,
+    "efluente": [
+      "intestinal"
+    ],
+    "flange": 60
+  },
+  {
+    "id": "placa-adesiva-sensura-mio-convex-light-50mm-16911",
+    "categoria": "duas-pecas",
+    "nome": "Placa Adesiva Sensura Mio Convex Light 50mm Recortável 15-30mm P/bolsa de Urostomia 11498",
+    "tipo": "Placa convexa",
+    "indicacoes": [
+      "Indicada para pessoas com estoma plano ou discretamente retraído.",
+      "Indicada para estomas ao nível da pele.",
+      "Indicada para estomas localizados em regiões com dobras e vincos periestomais.",
+      "Auxilia na protrusão do estoma, favorecendo a eliminação dos efluentes para dentro da bolsa.",
+      "Indicada para pacientes com dificuldade de vedação e episódios de vazamento.",
+      "Pode auxiliar na prevenção de infiltrações e complicações da pele periestomal.",
+      "Indicada para situações em que é necessária convexidade suave, com pressão moderada sobre a região abdominal."
+    ],
+    "caracteristicas": [
+      "Base adesiva convexa suave (Convex Light).",
+      "Tecnologia BodyFit, que favorece a adaptação aos contornos corporais.",
+      "Adesivo com composição especial, desenvolvido para rápida adesão à pele.",
+      "Acompanha dobras e vincos da região abdominal.",
+      "Exerce pressão moderada sobre a pele periestomal.",
+      "Sistema mecânico Click com confirmação sonora do encaixe.",
+      "Acoplamento identificado pela cor vermelha.",
+      "Permite a troca da bolsa sem remoção da base adesiva.",
+      "Compatível com bolsas SenSura Mio Click de flange 50 mm."
+    ],
+    "tamanho": "50mm",
+    "recorte": "15-30mm",
+    "marca": "Coloplast",
+    "referencia": "16911",
+    "tasy": "495984",
+    "kit": {
+      "placa": "495984",
+      "bolsaIntestinal": null,
+      "bolsaUrinaria": "495985 (não padrão)"
+    },
+    "imagens": [
+      "/produtos/placa-adesiva-sensura-mio-convex-light-50mm-16911-1.png"
+    ],
+    "componente": "placa",
+    "base": "convexa",
+    "efluente": [
+      "urinaria"
+    ],
+    "flange": 50
+  },
+  {
+    "id": "bolsa-alterna-transp-recort-midi-5975",
+    "categoria": "peca-unica",
+    "nome": "Bolsa Alterna Transp.recort. Midi",
+    "tipo": "Peça única intestinal plana",
+    "indicacoes": [
+      "Indicada para pessoas com colostomia ou ileostomia.",
+      "Indicada para coleta de efluentes intestinais.",
+      "Adequada para pacientes que necessitam de esvaziamento periódico da bolsa.",
+      "Indicada para estomas com diâmetro entre 10 e 55 mm.",
+      "Recomendada para usuários que preferem sistema de uma peça, com bolsa e base adesiva integradas.",
+      "Indicada para situações em que se deseja visualizar o conteúdo coletado, devido à transparência da bolsa."
+    ],
+    "caracteristicas": [
+      "Sistema de uma peça, com base adesiva integrada à bolsa.",
+      "Adesivo espiral Alterna, que combina diferentes materiais para favorecer a fixação e a proteção da pele.",
+      "Auxilia na absorção da umidade da região periestomal.",
+      "Bolsa transparente para visualização do efluente.",
+      "Base adesiva plana e recortável.",
+      "Revestimento posterior em tecido macio, que favorece o conforto e a respirabilidade da pele.",
+      "Película plástica à prova de odores.",
+      "Sistema drenável com fechamento por clamp (presilha).",
+      "Para troca, é necessária a remoção de todo o dispositivo."
+    ],
+    "tamanho": null,
+    "recorte": "Midi 10-55mm",
+    "marca": "Coloplast",
+    "referencia": "5975/17461",
+    "tasy": "81614",
+    "kit": null,
+    "imagens": [
+      "/produtos/bolsa-alterna-transp-recort-midi-5975-1.png"
+    ],
+    "componente": "peca-unica",
+    "base": "plana",
+    "efluente": [
+      "intestinal"
+    ],
+    "flange": null
+  },
+  {
+    "id": "bolsa-alterna-transp-recort-maxi-5985",
+    "categoria": "peca-unica",
+    "nome": "Bolsa Alterna Transp.recort. Maxi",
+    "tipo": "Peça única intestinal plana",
+    "indicacoes": [
+      "Indicada para pessoas com colostomia ou ileostomia.",
+      "Indicada para coleta de efluentes intestinais.",
+      "Adequada para pacientes que necessitam de esvaziamento periódico da bolsa.",
+      "Indicada para estomas com diâmetro entre 10 e 70 mm.",
+      "Recomendada para usuários que preferem sistema de uma peça, com base adesiva integrada.",
+      "Permite a visualização do efluente, facilitando o acompanhamento do conteúdo coletado."
+    ],
+    "caracteristicas": [
+      "Sistema de uma peça, com base adesiva integrada à bolsa.",
+      "Adesivo espiral Alterna, que favorece a fixação e a proteção da pele periestomal.",
+      "Auxilia na absorção da umidade da pele.",
+      "Base adesiva plana e recortável.",
+      "Bolsa transparente.",
+      "Sistema drenável com fechamento por clamp autoadesivo.",
+      "Película plástica à prova de odores.",
+      "Revestimento posterior em tecido macio, resistente à água e de secagem rápida.",
+      "Para substituição, é necessária a remoção de todo o dispositivo.",
+      "Produto de uso único."
+    ],
+    "tamanho": null,
+    "recorte": "Maxi 10-70mm",
+    "marca": "Coloplast",
+    "referencia": "5985/17455",
+    "tasy": "11350",
+    "kit": null,
+    "imagens": [
+      "/produtos/bolsa-alterna-transp-recort-maxi-5985-1.png"
+    ],
+    "componente": "peca-unica",
+    "base": "plana",
+    "efluente": [
+      "intestinal"
+    ],
+    "flange": null
+  },
+  {
+    "id": "bolsa-p-urostomia-alterna-convex-uro-maxi-12596",
+    "categoria": "peca-unica",
+    "nome": "Bolsa P/Urostomia Alterna Convex Uro Maxi",
+    "tipo": "Peça única urinária convexa",
+    "indicacoes": [
+      "Indicada para pessoas com urostomia.",
+      "Indicada para estomas planos, ao nível da pele ou retraídos.",
+      "Indicada para estomas localizados em dobras cutâneas profundas ou regiões com cicatrizes.",
+      "Indicada para pacientes com dificuldade de vedação e vazamentos recorrentes.",
+      "Auxilia na protrusão do estoma, favorecendo o direcionamento da urina para dentro da bolsa.",
+      "Indicada para situações em que é necessária convexidade para melhorar a adaptação do equipamento coletor."
+    ],
+    "caracteristicas": [
+      "Sistema de uma peça, com base adesiva integrada à bolsa.",
+      "Base adesiva convexa, disponível em diferentes níveis de pressão.",
+      "Adesivo espiral Alterna, que favorece a fixação e a proteção da pele periestomal.",
+      "Auxilia na absorção da umidade da pele.",
+      "Sistema antirrefluxo, que ajuda a evitar o retorno da urina em direção ao estoma.",
+      "Válvula de drenagem urinária.",
+      "Bolsa transparente para visualização do conteúdo.",
+      "Permite conexão a bolsa coletora de urina noturna compatível.",
+      "Para substituição, é necessária a remoção de todo o dispositivo.",
+      "Produto de uso único."
+    ],
+    "tamanho": null,
+    "recorte": "Maxi 15-43mm",
+    "marca": "Coloplast",
+    "referencia": "12596",
+    "tasy": "113796",
+    "kit": null,
+    "imagens": [
+      "/produtos/bolsa-p-urostomia-alterna-convex-uro-maxi-12596-1.png"
+    ],
+    "componente": "peca-unica",
+    "base": "convexa",
+    "efluente": [
+      "urinaria"
+    ],
+    "flange": null
+  },
+  {
+    "id": "bolsa-colostomia-drenavel-transp-recortavel-1197912",
+    "categoria": "peca-unica",
+    "nome": "Bolsa Colostomia Drenável Transp. Recortável",
+    "tipo": "Peça única intestinal",
+    "indicacoes": [
+      "Indicada para estomias intestinais (colostomia e ileostomia), para coleta e armazenamento de efluentes."
+    ],
+    "caracteristicas": [
+      "Recortável de 19 a 64 mm, permitindo adaptação ao tamanho do estoma.",
+      "Barreira protetora de pele Stomahesive®, composta por hidrocoloides (gelatina, pectina e carboximetilcelulose sódica).",
+      "Adesivo microporoso hipoalergênico e flexível.",
+      "Bolsa transparente, permitindo a visualização do efluente.",
+      "Confeccionada com três películas plásticas, com propriedades antiodor.",
+      "Tela externa perfurada, proporcionando maior conforto no contato com a pele.",
+      "Sistema drenável com fechamento por clamp (presilha).",
+      "Compatível com adaptação de cinto para estomia.",
+      "Produto de uso único."
+    ],
+    "tamanho": null,
+    "recorte": "19-64mm",
+    "marca": "Convatec",
+    "referencia": "1197912/22771",
+    "tasy": "81613",
+    "kit": null,
+    "imagens": [
+      "/produtos/bolsa-colostomia-drenavel-transp-recortavel-1197912-1.png"
+    ],
+    "componente": "peca-unica",
+    "base": null,
+    "efluente": [
+      "intestinal"
+    ],
+    "flange": null
+  },
+  {
+    "id": "bolsa-urostomia-active-837-anti-fluxo-64927",
+    "categoria": "peca-unica",
+    "nome": "Bolsa Urostomia Active 837 Anti-fluxo",
+    "tipo": "Peça única urinária",
+    "indicacoes": [
+      "Indicada para coleta de efluentes urinários em pacientes com urostomia, ureterostomia ou nefrostomia."
+    ],
+    "caracteristicas": [
+      "Placa adesiva recortável de 19 a 45 mm.",
+      "Barreira protetora de pele Stomahesive®, composta por gelatina, pectina e carboximetilcelulose sódica.",
+      "Bolsa transparente, flexível, macia e silenciosa.",
+      "Filme com propriedades antiodor.",
+      "Válvula antirrefluxo, que impede o retorno da urina em direção ao estoma.",
+      "Torneira inferior para drenagem da urina.",
+      "Suporte adesivo integrado ao redor da barreira protetora.",
+      "Sistema de uma peça, com bolsa e barreira adesiva integradas."
+    ],
+    "tamanho": null,
+    "recorte": "19-45mm",
+    "marca": "Convatec",
+    "referencia": "64927",
+    "tasy": "81633",
+    "kit": null,
+    "imagens": [
+      "/produtos/bolsa-urostomia-active-837-anti-fluxo-64927-1.png"
+    ],
+    "componente": "peca-unica",
+    "base": null,
+    "efluente": [
+      "urinaria"
+    ],
+    "flange": null
+  },
+  {
+    "id": "curativo-po-protetor-de-pele-para-estoma-28gr-1907",
+    "categoria": "adjuvantes",
+    "nome": "Curativo pó protetor de pele para estoma 28gr",
+    "marca": "Coloplast",
+    "tipo": "Adjuvante",
+    "indicacoes": [
+      "Indicado para absorver o excesso de umidade na região periestomal, especialmente em casos de dermatite e maceração, auxiliando na redução da irritação cutânea e na prevenção de danos à pele."
+    ],
+    "caracteristicas": [
+      "Absorve a umidade, mantendo a pele seca.",
+      "Reduz a irritação relacionada à umidade.",
+      "Auxilia na recuperação da superfície da pele com dermatite",
+      "Pode ser aplicado ao redor do estoma ou sob a base adesiva.",
+      "Favorece a aderência do equipamento coletor à pele, reduzindo o risco de vazamentos."
+    ],
+    "tamanho": null,
+    "recorte": null,
+    "referencia": "1907",
+    "tasy": "53264",
+    "kit": null,
+    "imagens": [
+      "/produtos/curativo-po-protetor-de-pele-para-estoma-28gr-1907-1.png"
+    ],
+    "componente": "adjuvante",
+    "base": null,
+    "efluente": [],
+    "flange": null
+  },
+  {
+    "id": "brava-pasta-para-estomia-sem-alcool-tubo-60gr-12050",
+    "categoria": "adjuvantes",
+    "nome": "Brava pasta para estomia sem álcool- tubo 60gr",
+    "marca": "Coloplast",
+    "tipo": "Adjuvante",
+    "indicacoes": [
+      "Indicada para preencher dobras, pregas, sulcos e irregularidades da pele periestomal, promovendo melhor adaptação da base adesiva e auxiliando na prevenção de vazamentos."
+    ],
+    "caracteristicas": [
+      "Fórmula sem álcool, proporcionando aplicação sem ardência.",
+      "Preenche irregularidades da pele, promovendo melhor vedação ao redor do estoma.",
+      "Auxilia na proteção da pele contra o contato com efluentes.",
+      "Resistente à erosão, contribuindo para maior durabilidade da vedação.",
+      "Pode ser utilizada em regiões sensíveis, conforme avaliação clínica.",
+      "Auxilia na prevenção de irritações e lesões periestomais relacionadas a vazamentos."
+    ],
+    "tamanho": null,
+    "recorte": null,
+    "referencia": "12050",
+    "tasy": "449567",
+    "kit": null,
+    "imagens": [
+      "/produtos/brava-pasta-para-estomia-sem-alcool-tubo-60gr-12050-1.png"
+    ],
+    "componente": "adjuvante",
+    "base": null,
+    "efluente": [],
+    "flange": null
+  },
+  {
+    "id": "filtro-gazes-ostomia-saida-pacote-c-10-unidades-0509",
+    "categoria": "adjuvantes",
+    "nome": "Filtro gazes ostomia saída pacote c/10 unidades",
+    "marca": "Coloplast",
+    "tipo": "Adjuvante",
+    "indicacoes": [
+      "Indicado para auxiliar na neutralização de odores provenientes dos gases eliminados pelo estoma, proporcionando maior discrição e conforto durante o uso do equipamento coletor."
+    ],
+    "caracteristicas": [
+      "Composto por carvão ativado, que auxilia na neutralização dos odores.",
+      "Adesivo, permitindo fixação diretamente na bolsa coletora.",
+      "Possui sistema de saída de gases, auxiliando no controle da pressão interna da bolsa.",
+      "Contribui para reduzir o abaulamento da bolsa causado pelo acúmulo de gases.",
+      "Permite ajustar o fluxo de saída dos gases por meio de perfurações realizadas com o alfinete especial fornecido.",
+      "Fácil aplicação e utilização."
+    ],
+    "tamanho": null,
+    "recorte": null,
+    "referencia": "0509",
+    "tasy": "81733",
+    "kit": null,
+    "imagens": [
+      "/produtos/filtro-gazes-ostomia-saida-pacote-c-10-unidades-0509-1.png"
+    ],
+    "componente": "adjuvante",
+    "base": null,
+    "efluente": [],
+    "flange": null
+  },
+  {
+    "id": "stomahesive-pasta-protetora-de-pele-tubo-56-7gr-183910",
+    "categoria": "adjuvantes",
+    "nome": "Stomahesive pasta protetora de pele tubo 56,7gr",
+    "marca": "Convatec",
+    "tipo": "Adjuvante",
+    "indicacoes": [
+      "Indicada para preencher dobras, pregas e irregularidades da pele periestomal, auxiliando na vedação e na fixação do equipamento coletor, reduzindo o risco de vazamentos."
+    ],
+    "caracteristicas": [
+      "Auxilia no preenchimento de irregularidades da pele ao redor do estoma.",
+      "Promove melhor adaptação e aderência da base adesiva.",
+      "Atua como barreira protetora contra o contato da pele com efluentes.",
+      "Auxilia na prevenção de irritações e lesões periestomais decorrentes de vazamentos.",
+      "Favorece maior segurança e durabilidade da fixação do equipamento coletor."
+    ],
+    "tamanho": null,
+    "recorte": null,
+    "referencia": "183910",
+    "tasy": "1563",
+    "kit": null,
+    "imagens": [
+      "/produtos/stomahesive-pasta-protetora-de-pele-tubo-56-7gr-183910-1.png"
+    ],
+    "componente": "adjuvante",
+    "base": null,
+    "efluente": [],
+    "flange": null
+  },
+  {
+    "id": "cinto-p-bolsa-de-ostomia-7299",
+    "categoria": "adjuvantes",
+    "nome": "Cinto p/bolsa de ostomia",
+    "marca": "Hollister",
+    "tipo": "Adjuvante",
+    "indicacoes": [
+      "Indicado para proporcionar maior segurança e sustentação ao equipamento coletor, auxiliando na estabilidade e fixação durante as atividades diárias."
+    ],
+    "caracteristicas": [
+      "Cinto ajustável.",
+      "Proporciona suporte adicional ao equipamento coletor.",
+      "Possui comprimento para cintura de até 42 polegadas (aproximadamente 107 cm).",
+      "Auxilia na estabilidade da bolsa coletora.",
+      "Possui sistema de fixação compatível com o equipamento."
+    ],
+    "tamanho": null,
+    "recorte": null,
+    "referencia": "7299/7300",
+    "tasy": "81661",
+    "kit": null,
+    "imagens": [
+      "/produtos/cinto-p-bolsa-de-ostomia-7299-1.png"
+    ],
+    "componente": "adjuvante",
+    "base": null,
+    "efluente": [],
+    "flange": null
+  },
+  {
+    "id": "anel-p-estomia-plano-slim-adapt-ceraring-48mm-8815",
+    "categoria": "adjuvantes",
+    "nome": "Anel p/estomia plano Slim Adapt Ceraring 48mm",
+    "marca": "Hollister",
+    "tipo": "Adjuvante",
+    "indicacoes": [
+      "Indicado para preencher irregularidades, dobras e depressões na pele periestomal, proporcionando melhor vedação entre a pele e a base adesiva do equipamento coletor, auxiliando na prevenção de vazamentos."
+    ],
+    "caracteristicas": [
+      "Anel moldável e flexível, adaptável ao formato do estoma.",
+      "Com tecnologia CeraPlus, contendo ceramidas, que auxiliam na proteção da barreira natural da pele.",
+      "Auxilia na prevenção do contato dos efluentes com a pele periestomal.",
+      "Melhora a adaptação e a vedação do equipamento coletor.",
+      "Pode ser esticado, moldado ou cortado conforme a necessidade.",
+      "Auxilia na proteção da pele contra irritações e danos relacionados a vazamentos."
+    ],
+    "tamanho": null,
+    "recorte": null,
+    "referencia": "8815",
+    "tasy": "434482",
+    "kit": null,
+    "imagens": [
+      "/produtos/anel-p-estomia-plano-slim-adapt-ceraring-48mm-8815-1.png"
+    ],
+    "componente": "adjuvante",
+    "base": null,
+    "efluente": [],
+    "flange": null
+  },
+  {
+    "id": "curativo-protetor-cutaneo-sem-alcool-spray-28ml-3346",
+    "categoria": "adjuvantes",
+    "nome": "Curativo protetor cutâneo sem álcool- spray 28ml- Cavilon",
+    "marca": "3M",
+    "tipo": "Adjuvante",
+    "indicacoes": [
+      "Indicada para proteger a pele íntegra ou fragilizada contra a ação de fluidos corporais, umidade, fricção e lesões relacionadas à remoção de adesivos médicos. Pode ser utilizada na proteção da pele periestomal e em regiões expostas à umidade."
+    ],
+    "caracteristicas": [
+      "Fórmula sem álcool, não provoca ardência durante a aplicação.",
+      "Forma uma película transparente, uniforme e respirável sobre a pele.",
+      "Secagem rápida, aproximadamente 30 segundos.",
+      "Oferece proteção por até 72 horas, conforme condições de uso.",
+      "Em cuidados relacionados à incontinência, pode-se utilizar a terceira troca de fralda como referência prática para reaplicação.",
+      "Permite a visualização da pele sem necessidade de remoção da película.",
+      "Auxilia na prevenção de dermatites associadas à umidade e lesões por adesivos.",
+      "Frasco de 28 ml, com rendimento aproximado de 160 borrifadas.",
+      "Indicado para adultos, crianças e bebês acima de 1 mês."
+    ],
+    "tamanho": null,
+    "recorte": null,
+    "referencia": "3346",
+    "tasy": "259678",
+    "kit": null,
+    "imagens": [
+      "/produtos/curativo-protetor-cutaneo-sem-alcool-spray-28ml-3346-1.png"
+    ],
+    "componente": "adjuvante",
+    "base": null,
+    "efluente": [],
+    "flange": null
+  }
+]

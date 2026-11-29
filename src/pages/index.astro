@@ -1,0 +1,90 @@
+---
+import Base from '../layouts/Base.astro';
+import { produtos, categorias, INSTITUICAO } from '../lib/produtos';
+
+const qtd = (id: string) => produtos.filter((p) => p.categoria === id).length;
+const destaque = (id: string) => produtos.find((p) => p.categoria === id)!.imagens[0];
+const flanges = [...new Set(produtos.map((p) => p.flange).filter(Boolean))].sort();
+---
+<Base>
+  <section class="hero">
+    <div class="container hero-in">
+      <div>
+        <p class="sobre">{INSTITUICAO.sigla} · {INSTITUICAO.nome}</p>
+        <h1>Equipamentos institucionais para estomias urinárias e intestinais</h1>
+        <p class="lead">Consulte placas, bolsas e adjuvantes padronizados: indicação, características, tamanho de recorte, referência do fabricante e código TASY, com a compatibilidade entre placa e bolsa.</p>
+        <div class="acoes">
+          <a class="btn" href="/catalogo">Abrir catálogo</a>
+          <a class="btn secundario" href="/catalogo?v=tabela">Ver em tabela</a>
+        </div>
+      </div>
+      <!-- Ilustração provisória: pode ser trocada por uma do unDraw (undraw.co) na cor #0b6e77 -->
+      <svg class="ilustra" viewBox="0 0 320 260" role="img" aria-label="Ilustração de prancheta com lista de equipamentos">
+        <rect x="40" y="20" width="200" height="230" rx="16" fill="var(--surface)" stroke="var(--line)" stroke-width="2"/>
+        <rect x="105" y="8" width="70" height="26" rx="8" fill="var(--accent)"/>
+        <g fill="var(--accent-soft)">
+          <rect x="62" y="60" width="44" height="44" rx="8"/><rect x="62" y="122" width="44" height="44" rx="8"/><rect x="62" y="184" width="44" height="44" rx="8"/>
+        </g>
+        <g fill="none" stroke="var(--accent)" stroke-width="3">
+          <circle cx="84" cy="82" r="12"/><circle cx="84" cy="144" r="12"/><circle cx="84" cy="206" r="12"/>
+        </g>
+        <g fill="var(--line)">
+          <rect x="120" y="66" width="96" height="10" rx="5"/><rect x="120" y="86" width="64" height="8" rx="4"/>
+          <rect x="120" y="128" width="96" height="10" rx="5"/><rect x="120" y="148" width="72" height="8" rx="4"/>
+          <rect x="120" y="190" width="96" height="10" rx="5"/><rect x="120" y="210" width="56" height="8" rx="4"/>
+        </g>
+        <circle cx="262" cy="190" r="44" fill="var(--accent)" opacity=".12"/>
+        <circle cx="252" cy="180" r="26" fill="none" stroke="var(--accent)" stroke-width="7"/>
+        <line x1="271" y1="199" x2="296" y2="224" stroke="var(--accent)" stroke-width="9" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2>Categorias</h2>
+    <div class="cats">
+      {categorias.map((c) => (
+        <a class="cat" href={`/catalogo?cat=${c.id}`}>
+          <div class="foto"><img src={destaque(c.id)} alt="" loading="lazy" /></div>
+          <div>
+            <h3>{c.titulo}</h3>
+            <p>{c.resumo}</p>
+            <span class="selo">{qtd(c.id)} itens</span>
+          </div>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="container como">
+    <h2>Como consultar</h2>
+    <ol>
+      <li><strong>Busque pelo que você tem em mãos:</strong> nome, marca, referência do fabricante ou código TASY.</li>
+      <li><strong>Filtre</strong> por tipo de placa (plana, convexa ou côncava), por estomia intestinal ou urinária e pelo tamanho do flange ({flanges.map((f) => `${f} mm`).join(', ')}).</li>
+      <li><strong>Escolha a visualização:</strong> tabela completa, como no documento original, ou cards com foto.</li>
+      <li><strong>Abra o produto</strong> para ver as placas e bolsas compatíveis no sistema de duas peças.</li>
+    </ol>
+  </section>
+</Base>
+
+<style>
+  .hero { background: linear-gradient(180deg, var(--accent-soft), transparent); padding: 56px 0 32px; }
+  .hero-in { display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: center; }
+  .sobre { color: var(--accent); font-weight: 700; margin: 0 0 8px; font-size: .9rem; letter-spacing: .02em; }
+  h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 0 0 16px; }
+  .lead { color: var(--muted); font-size: 1.1rem; max-width: 60ch; }
+  .acoes { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
+  .ilustra { width: 100%; max-width: 340px; justify-self: center; }
+  h2 { margin: 48px 0 16px; }
+  .cats { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .cat { display: grid; grid-template-columns: 96px 1fr; gap: 16px; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); text-decoration: none; color: inherit; transition: border-color .15s; }
+  .cat:hover { border-color: var(--accent); }
+  .cat h3 { margin: 0 0 6px; font-size: 1.05rem; }
+  .cat p { margin: 0 0 10px; color: var(--muted); font-size: .9rem; }
+  .como ol { padding-left: 1.2em; max-width: 75ch; }
+  .como li + li { margin-top: 8px; }
+  @media (max-width: 760px) {
+    .hero-in { grid-template-columns: 1fr; }
+    .ilustra { max-width: 220px; order: -1; }
+  }
+</style>

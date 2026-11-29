@@ -1,0 +1,104 @@
+---
+import Base from '../../layouts/Base.astro';
+import { produtos, compativeis, tituloCategoria, type Produto } from '../../lib/produtos';
+
+export function getStaticPaths() {
+  return produtos.map((p) => ({ params: { id: p.id }, props: { p } }));
+}
+
+const { p } = Astro.props as { p: Produto };
+const comp = compativeis(p);
+const fatos = [
+  ['Tamanho do flange', p.tamanho],
+  ['Área de recorte', p.recorte],
+  ['Marca', p.marca],
+  ['Referência', p.referencia],
+  ['Código TASY', p.tasy],
+].filter(([, v]) => v) as [string, string][];
+const tituloComp = p.componente === 'bolsa' ? 'Placas compatíveis' : 'Bolsas compatíveis';
+---
+<Base titulo={p.nome} descricao={`${p.tipo} ${p.marca}. ${p.indicacoes[0] ?? ''}`}>
+  <div class="container">
+    <nav class="trilha" aria-label="Trilha">
+      <a href="/catalogo">Catálogo</a> › <a href={`/catalogo?cat=${p.categoria}`}>{tituloCategoria(p.categoria)}</a>
+    </nav>
+
+    <article class="produto">
+      <div class={`galeria n${p.imagens.length}`}>
+        {p.imagens.map((src, i) => <div class="foto"><img src={src} alt={`${p.nome}, imagem ${i + 1}`} /></div>)}
+      </div>
+
+      <div class="info">
+        <div class="selos"><span class="selo">{p.tipo}</span><span class="selo marca">{p.marca}</span></div>
+        <h1>{p.nome}</h1>
+        <dl class="fatos">
+          {fatos.map(([k, v]) => <div><dt>{k}</dt><dd class={/Refer|TASY/.test(k) ? 'codigo' : ''}>{v}</dd></div>)}
+        </dl>
+
+        {comp.length > 0 && (
+          <section class="compat">
+            <h2>{tituloComp}</h2>
+            <ul>
+              {comp.map((c) => (
+                <li>
+                  {c.produto ? (
+                    <a href={`/produto/${c.produto.id}`} class="mini">
+                      <div class="foto"><img src={c.produto.imagens[0]} alt="" /></div>
+                      <span><small>{c.rotulo} · TASY <span class="codigo">{c.codigo}</span></small>{c.produto.nome}</span>
+                    </a>
+                  ) : (
+                    <div class="mini sem">
+                      <span><small>{c.rotulo}</small>TASY <span class="codigo">{c.codigo}</span>. Item não consta neste catálogo.</span>
+                    </div>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+      </div>
+    </article>
+
+    <div class="textos">
+      <section>
+        <h2>Indicação</h2>
+        <ul class="lista">{p.indicacoes.map((x) => <li>{x}</li>)}</ul>
+      </section>
+      <section>
+        <h2>Características</h2>
+        <ul class="lista">{p.caracteristicas.map((x) => <li>{x}</li>)}</ul>
+      </section>
+    </div>
+
+    <p class="voltar"><a href="/catalogo">← Voltar ao catálogo</a></p>
+  </div>
+</Base>
+
+<style>
+  .trilha { margin: 24px 0; color: var(--muted); font-size: .9rem; }
+  .trilha a { color: var(--muted); }
+  .produto { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 40px; align-items: start; }
+  .galeria { display: grid; gap: 12px; }
+  .galeria.n2 { grid-template-columns: 1fr 1fr; }
+  .galeria .foto { padding: 8%; }
+  h1 { font-size: clamp(1.4rem, 3vw, 2rem); margin: 12px 0 20px; }
+  .selos { display: flex; gap: 6px; flex-wrap: wrap; }
+  .fatos { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; margin: 0; }
+  .fatos div { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; }
+  dt { font-size: .75rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  dd { margin: 2px 0 0; font-weight: 600; }
+  .compat h2, .textos h2 { font-size: 1.1rem; margin: 28px 0 12px; }
+  .compat ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .mini { display: grid; grid-template-columns: 64px 1fr; gap: 12px; align-items: center; padding: 8px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--text); text-decoration: none; }
+  .mini:hover { border-color: var(--accent); }
+  .mini.sem { grid-template-columns: 1fr; background: var(--warn-soft); }
+  .mini small { display: block; color: var(--muted); font-size: .78rem; }
+  .mini .foto { padding: 6px; }
+  .textos { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 16px; }
+  .textos section { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 4px 24px 20px; }
+  .voltar { margin-top: 32px; }
+  @media (max-width: 760px) {
+    .produto, .textos { grid-template-columns: 1fr; gap: 16px; }
+    .galeria { max-width: 420px; }
+  }
+</style>

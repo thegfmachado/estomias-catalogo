@@ -1,0 +1,66 @@
+---
+import '../styles/global.css';
+import { INSTITUICAO } from '../lib/produtos';
+
+interface Props { titulo?: string; descricao?: string }
+const { titulo, descricao = `Catálogo de equipamentos institucionais para estomias urinárias e intestinais do ${INSTITUICAO.nome} (${INSTITUICAO.sigla}).` } = Astro.props;
+const tituloCompleto = titulo ? `${titulo} · Estomias ${INSTITUICAO.sigla}` : `Equipamentos para Estomias · ${INSTITUICAO.sigla}`;
+const atual = Astro.url.pathname;
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tituloCompleto}</title>
+    <meta name="description" content={descricao} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="topo">
+      <div class="container topo-in">
+        <a class="marca-site" href="/">
+          <span class="sigla">{INSTITUICAO.sigla}</span>
+          <span class="nome-site">
+            <strong>Estomias</strong>
+            <small>{INSTITUICAO.nome}</small>
+          </span>
+        </a>
+        <nav>
+          <a href="/" aria-current={atual === '/' ? 'page' : undefined}>Início</a>
+          <a href="/catalogo" aria-current={atual.startsWith('/catalogo') || atual.startsWith('/produto') ? 'page' : undefined}>Catálogo</a>
+        </nav>
+      </div>
+    </header>
+    <main><slot /></main>
+    <footer class="rodape">
+      <div class="container">
+        <p><strong>Material institucional do {INSTITUICAO.nome} ({INSTITUICAO.sigla}).</strong>
+          Conteúdo de consulta sobre os equipamentos padronizados para estomias urinárias e intestinais. Não substitui a avaliação de um profissional de saúde.</p>
+        <p>Marcas e imagens de produtos pertencem aos respectivos fabricantes. Última atualização: {INSTITUICAO.atualizacao}.</p>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .topo { background: var(--surface); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; }
+  .topo-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; }
+  .marca-site { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); }
+  .sigla { background: var(--accent); color: var(--accent-text); font-weight: 700; letter-spacing: .04em; padding: 6px 9px; border-radius: 8px; font-size: .9rem; }
+  .nome-site { display: flex; flex-direction: column; line-height: 1.15; }
+  .nome-site small { color: var(--muted); font-size: .78rem; }
+  nav { display: flex; gap: 4px; }
+  nav a { padding: 8px 12px; border-radius: 8px; text-decoration: none; color: var(--muted); font-weight: 600; }
+  nav a[aria-current='page'] { color: var(--accent); background: var(--accent-soft); }
+  .rodape { margin-top: 64px; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; padding: 24px 0 40px; }
+  .rodape p { margin: 0 0 8px; max-width: 75ch; }
+  @media (max-width: 520px) { .nome-site small { display: none; } }
+  @media print {
+    .topo { position: static; }
+    nav { display: none; }
+  }
+</style>

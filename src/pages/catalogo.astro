@@ -1,0 +1,281 @@
+---
+import Base from '../layouts/Base.astro';
+import { produtos, categorias, compativeis, textoBusca, rotuloBase, type Produto } from '../lib/produtos';
+
+const marcas = [...new Set(produtos.map((p) => p.marca))].sort();
+const flanges = [...new Set(produtos.map((p) => p.flange).filter(Boolean))].sort() as number[];
+const grupos = categorias.map((c) => ({ ...c, itens: produtos.filter((p) => p.categoria === c.id) }));
+
+const attrs = (p: Produto) => ({
+  'data-item': '',
+  'data-cat': p.categoria,
+  'data-comp': p.componente,
+  'data-base': p.base ?? '',
+  'data-eflu': p.efluente.join(' '),
+  'data-flange': p.flange ?? '',
+  'data-marca': p.marca,
+  'data-busca': textoBusca(p),
+});
+const medida = (p: Produto) => [p.tamanho && `Flange ${p.tamanho}`, p.recorte && `Recorte ${p.recorte}`].filter(Boolean);
+---
+<Base titulo="Catálogo">
+  <div class="container">
+    <header class="cab">
+      <h1>Catálogo</h1>
+      <p class="contagem" aria-live="polite"><span id="qtd">{produtos.length}</span> de {produtos.length} itens</p>
+    </header>
+
+    <form id="filtros" class="filtros" role="search" onsubmit="return false">
+      <label class="busca">
+        <span class="sr-only">Buscar</span>
+        <input type="search" name="q" placeholder="Buscar por nome, marca, referência ou código TASY" autocomplete="off" />
+      </label>
+      <div class="selects">
+        <label>Categoria
+          <select name="cat"><option value="">Todas</option>{categorias.map((c) => <option value={c.id}>{c.titulo.replace('Equipamento de ', '')}</option>)}</select>
+        </label>
+        <label>Componente
+          <select name="comp"><option value="">Todos</option><option value="placa">Placa</option><option value="bolsa">Bolsa</option><option value="peca-unica">Peça única</option><option value="adjuvante">Adjuvante</option></select>
+        </label>
+        <label>Base
+          <select name="base"><option value="">Todas</option>{Object.entries(rotuloBase).map(([v, l]) => <option value={v}>{l}</option>)}</select>
+        </label>
+        <label>Estomia
+          <select name="eflu"><option value="">Todas</option><option value="intestinal">Intestinal</option><option value="urinaria">Urinária</option></select>
+        </label>
+        <label>Flange
+          <select name="flange"><option value="">Todos</option>{flanges.map((f) => <option value={f}>{f} mm</option>)}</select>
+        </label>
+        <label>Marca
+          <select name="marca"><option value="">Todas</option>{marcas.map((m) => <option value={m}>{m}</option>)}</select>
+        </label>
+      </div>
+      <div class="barra">
+        <div class="alternar" role="group" aria-label="Visualização">
+          <button type="button" data-v="tabela">Tabela</button>
+          <button type="button" data-v="cards">Cards</button>
+        </div>
+        <button type="button" id="limpar" class="link">Limpar filtros</button>
+        <button type="button" id="imprimir" class="link">Imprimir</button>
+      </div>
+    </form>
+
+    <div id="lista" class="ver-tabela">
+      {grupos.map((g) => (
+        <section class="grupo" data-grupo>
+          <h2>{g.titulo}</h2>
+
+          <div class="tabela-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Foto</th><th>Nome</th><th>Indicação</th><th>Características</th>
+                  <th>Tamanho / recorte</th><th>Marca</th><th>Referência</th><th>Código TASY</th>
+                </tr>
+              </thead>
+              <tbody>
+                {g.itens.map((p) => (
+                  <tr {...attrs(p)}>
+                    <td class="c-foto">
+                      <a href={`/produto/${p.id}`} class="fotos">
+                        {p.imagens.map((src) => <div class="foto"><img src={src} alt={p.nome} loading="lazy" /></div>)}
+                      </a>
+                    </td>
+                    <td class="c-nome">
+                      <a href={`/produto/${p.id}`}><strong>{p.nome}</strong></a>
+                      <div><span class="selo">{p.tipo}</span></div>
+                    </td>
+                    <td class="c-texto"><ul class="lista">{p.indicacoes.map((x) => <li>{x}</li>)}</ul></td>
+                    <td class="c-texto"><ul class="lista">{p.caracteristicas.map((x) => <li>{x}</li>)}</ul></td>
+                    <td class="c-curta">{medida(p).length ? medida(p).map((m) => <div>{m}</div>) : '—'}</td>
+                    <td class="c-curta">{p.marca}</td>
+                    <td class="c-curta codigo">{p.referencia}</td>
+                    <td class="c-curta">
+                      {p.kit ? (
+                        <dl class="kit">
+                          <dt>Placa</dt><dd class="codigo">{p.kit.placa}</dd>
+                          {compativeis(p).map((c) => (
+                            <><dt>{c.rotulo}</dt><dd class="codigo">{c.produto ? <a href={`/produto/${c.produto.id}`}>{c.codigo}</a> : c.codigo}</dd></>
+                          ))}
+                        </dl>
+                      ) : <span class="codigo">{p.tasy}</span>}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <div class="cards">
+            {g.itens.map((p) => (
+              <a class="card" href={`/produto/${p.id}`} {...attrs(p)}>
+                <div class="foto"><img src={p.imagens[0]} alt="" loading="lazy" /></div>
+                <div class="card-txt">
+                  <div class="selos"><span class="selo">{p.tipo}</span><span class="selo marca">{p.marca}</span></div>
+                  <h3>{p.nome}</h3>
+                  {medida(p).length > 0 && <p class="medida">{medida(p).join(' · ')}</p>}
+                  <p class="cod">Ref. <span class="codigo">{p.referencia}</span> · TASY <span class="codigo">{p.tasy}</span></p>
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
+      ))}
+      <p id="vazio" class="vazio" hidden>Nenhum item encontrado com esses filtros. <button type="button" class="link" data-limpar>Limpar filtros</button></p>
+    </div>
+  </div>
+</Base>
+
+<script>
+  const form = document.getElementById('filtros') as HTMLFormElement;
+  const lista = document.getElementById('lista')!;
+  const qtd = document.getElementById('qtd')!;
+  const vazio = document.getElementById('vazio')!;
+  const CAMPOS = ['cat', 'comp', 'base', 'eflu', 'flange', 'marca'] as const;
+  const semAcento = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+
+  function lerPreferida() {
+    try { return localStorage.getItem('estomias-visao'); } catch { return null; }
+  }
+  function salvarPreferida(v: string) {
+    try { localStorage.setItem('estomias-visao', v); } catch { /* sem armazenamento */ }
+  }
+
+  let visao = 'tabela';
+
+  function estadoDoForm() {
+    const d = new FormData(form);
+    return Object.fromEntries([...d.entries()].map(([k, v]) => [k, String(v)]));
+  }
+
+  function aplicar() {
+    const e = estadoDoForm();
+    const termos = semAcento(e.q ?? '').split(/\s+/).filter(Boolean);
+    let visiveis = 0;
+    lista.querySelectorAll<HTMLElement>('[data-grupo]').forEach((g) => {
+      let noGrupo = 0;
+      g.querySelectorAll<HTMLElement>('[data-item]').forEach((el) => {
+        const d = el.dataset;
+        const ok =
+          (!e.cat || d.cat === e.cat) &&
+          (!e.comp || d.comp === e.comp) &&
+          (!e.base || d.base === e.base) &&
+          (!e.eflu || (d.eflu ?? '').split(' ').includes(e.eflu)) &&
+          (!e.flange || d.flange === e.flange) &&
+          (!e.marca || d.marca === e.marca) &&
+          termos.every((t) => (d.busca ?? '').includes(t));
+        el.hidden = !ok;
+        if (ok && el.tagName === 'TR') noGrupo++;
+      });
+      g.hidden = noGrupo === 0;
+      visiveis += noGrupo;
+    });
+    qtd.textContent = String(visiveis);
+    vazio.hidden = visiveis > 0;
+    lista.className = `ver-${visao}`;
+    form.querySelectorAll<HTMLButtonElement>('[data-v]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.v === visao)));
+
+    const url = new URL(location.href);
+    url.search = '';
+    for (const [k, v] of Object.entries(e)) if (v) url.searchParams.set(k, v);
+    if (visao !== 'tabela') url.searchParams.set('v', visao);
+    history.replaceState(null, '', url);
+  }
+
+  function limpar() {
+    form.reset();
+    aplicar();
+  }
+
+  // Estado inicial a partir da URL (links compartilháveis, ex.: /catalogo?flange=57)
+  const params = new URLSearchParams(location.search);
+  for (const k of ['q', ...CAMPOS]) {
+    const el = form.elements.namedItem(k) as HTMLInputElement | HTMLSelectElement | null;
+    if (el && params.get(k)) el.value = params.get(k)!;
+  }
+  visao = params.get('v') ?? lerPreferida() ?? (matchMedia('(max-width: 760px)').matches ? 'cards' : 'tabela');
+
+  form.addEventListener('input', aplicar);
+  form.querySelectorAll<HTMLButtonElement>('[data-v]').forEach((b) =>
+    b.addEventListener('click', () => { visao = b.dataset.v!; salvarPreferida(visao); aplicar(); }),
+  );
+  document.getElementById('limpar')!.addEventListener('click', limpar);
+  lista.querySelector('[data-limpar]')!.addEventListener('click', limpar);
+  document.getElementById('imprimir')!.addEventListener('click', () => {
+    const antes = visao;
+    visao = 'tabela'; aplicar();
+    window.print();
+    visao = antes; aplicar();
+  });
+  aplicar();
+</script>
+
+<style>
+  .cab { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 32px; }
+  .cab h1 { margin: 0; }
+  .contagem { color: var(--muted); margin: 0; }
+
+  .filtros { position: sticky; top: 64px; z-index: 5; background: var(--bg); padding: 16px 0 12px; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+  .busca input { width: 100%; padding: 12px 16px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font: inherit; }
+  .busca input:focus, select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .selects { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin-top: 10px; }
+  .selects label { display: flex; flex-direction: column; font-size: .75rem; font-weight: 600; color: var(--muted); gap: 4px; }
+  select { padding: 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font: inherit; font-size: .9rem; min-width: 0; }
+  .barra { display: flex; align-items: center; gap: 16px; margin-top: 10px; flex-wrap: wrap; }
+  .alternar { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--surface); }
+  .alternar button { border: 0; background: none; padding: 6px 16px; border-radius: 999px; font: inherit; font-weight: 600; color: var(--muted); cursor: pointer; }
+  .alternar button[aria-pressed='true'] { background: var(--accent); color: var(--accent-text); }
+  .link { border: 0; background: none; color: var(--accent); font: inherit; font-weight: 600; cursor: pointer; padding: 0; text-decoration: underline; text-underline-offset: 3px; }
+
+  .grupo h2 { margin: 32px 0 12px; font-size: 1.2rem; text-transform: uppercase; letter-spacing: .04em; color: var(--accent); }
+  .ver-tabela .cards, .ver-cards .tabela-wrap { display: none; }
+
+  /* Tabela */
+  .tabela-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+  table { border-collapse: collapse; width: 100%; min-width: 1100px; font-size: .88rem; }
+  th { text-align: left; background: var(--accent-soft); color: var(--accent); font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; padding: 10px 12px; position: sticky; top: 0; }
+  td { padding: 14px 12px; border-top: 1px solid var(--line); vertical-align: top; }
+  .c-foto { width: 120px; }
+  .fotos { display: grid; gap: 6px; }
+  .c-nome { width: 190px; }
+  .c-nome a { color: var(--text); text-decoration: none; }
+  .c-nome a:hover { color: var(--accent); }
+  .c-nome .selo { margin-top: 8px; }
+  .c-texto { min-width: 240px; }
+  .c-curta { white-space: nowrap; }
+  .kit { margin: 0; display: grid; gap: 2px; }
+  .kit dt { font-size: .72rem; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
+  .kit dt:not(:first-child) { margin-top: 6px; }
+  .kit dd { margin: 0; }
+
+  /* Cards */
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+  .card { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 12px; text-decoration: none; color: inherit; transition: border-color .15s; }
+  .card:hover { border-color: var(--accent); }
+  .card[hidden] { display: none; }
+  .card .foto { border: 0; }
+  .card-txt { padding: 10px 4px 4px; }
+  .selos { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card h3 { font-size: 1rem; margin: 10px 0 6px; }
+  .medida, .cod { margin: 0; color: var(--muted); font-size: .85rem; }
+  .cod { margin-top: 4px; }
+
+  .vazio { text-align: center; color: var(--muted); padding: 48px 0; }
+
+  @media (max-width: 900px) { .selects { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 520px) {
+    .selects { grid-template-columns: repeat(2, 1fr); }
+    .filtros { position: static; }
+  }
+
+  @page { size: A4 landscape; margin: 12mm; }
+  @media print {
+    .filtros, .cab .contagem { display: none; }
+    .tabela-wrap { overflow: visible; box-shadow: none; border: 0; }
+    table { min-width: 0; font-size: 9pt; }
+    tr { break-inside: avoid; }
+    th { position: static; }
+    .c-foto { width: 80px; }
+    a { color: inherit; text-decoration: none; }
+  }
+</style>

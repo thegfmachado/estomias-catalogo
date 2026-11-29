@@ -1,0 +1,76 @@
+:root {
+  --bg: #f6f8f9;
+  --surface: #ffffff;
+  --text: #17242b;
+  --muted: #56666f;
+  --line: #dde4e8;
+  --accent: #0b6e77;
+  --accent-soft: #e2f1f2;
+  --accent-text: #ffffff;
+  --warn-soft: #fff4dc;
+  --radius: 12px;
+  --shadow: 0 1px 2px rgb(16 40 50 / 6%), 0 4px 16px rgb(16 40 50 / 6%);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f171b;
+    --surface: #172227;
+    --text: #e4ecef;
+    --muted: #9db0b8;
+    --line: #2a3a41;
+    --accent: #4fc1ca;
+    --accent-soft: #173a3e;
+    --accent-text: #0f171b;
+    --warn-soft: #3a3220;
+    --shadow: none;
+    color-scheme: dark;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.55 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+a { color: var(--accent); }
+img { max-width: 100%; display: block; }
+h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
+
+.container { width: min(1200px, 100% - 32px); margin-inline: auto; }
+
+.btn {
+  display: inline-flex; align-items: center; gap: .5em;
+  padding: .7em 1.2em; border-radius: 999px; border: 1px solid var(--accent);
+  background: var(--accent); color: var(--accent-text);
+  font: inherit; font-weight: 600; text-decoration: none; cursor: pointer;
+}
+.btn.secundario { background: transparent; color: var(--accent); }
+
+.selo {
+  display: inline-block; padding: .15em .6em; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent);
+  font-size: .8rem; font-weight: 600; white-space: nowrap;
+}
+.selo.marca { background: transparent; border: 1px solid var(--line); color: var(--muted); }
+
+/* Foto do produto: moldura branca de proporção fixa, a imagem nunca distorce */
+.foto {
+  background: #fff; border-radius: 10px; border: 1px solid var(--line);
+  aspect-ratio: 1; display: grid; place-items: center; padding: 10%;
+}
+.foto img { width: 100%; height: 100%; object-fit: contain; }
+
+.lista { margin: 0; padding-left: 1.1em; }
+.lista li + li { margin-top: .25em; }
+
+.codigo { font-variant-numeric: tabular-nums; font-family: ui-monospace, 'SF Mono', Consolas, monospace; font-size: .92em; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
