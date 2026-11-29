@@ -61,12 +61,18 @@ h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
 }
 .selo.marca { background: transparent; border: 1px solid var(--line); color: var(--muted); }
 
-/* Foto do produto: moldura branca de proporção fixa, a imagem nunca distorce */
+/* Foto do produto: moldura branca quadrada. A imagem fica posicionada por dentro
+   (absolute), então nunca altera o tamanho da moldura nem distorce. */
 .foto {
+  --respiro: 10%;
+  position: relative; width: 100%; aspect-ratio: 1;
   background: #fff; border-radius: 10px; border: 1px solid var(--line);
-  aspect-ratio: 1; display: grid; place-items: center; padding: 10%;
 }
-.foto img { width: 100%; height: 100%; object-fit: contain; }
+.foto img {
+  position: absolute; inset: var(--respiro);
+  width: calc(100% - 2 * var(--respiro)); height: calc(100% - 2 * var(--respiro));
+  object-fit: contain;
+}
 
 .lista { margin: 0; padding-left: 1.1em; }
 .lista li + li { margin-top: .25em; }

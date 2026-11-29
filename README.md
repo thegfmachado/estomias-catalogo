@@ -1,6 +1,6 @@
-# Equipamentos para Estomias · HAOC
+# Guia de Equipamentos para Estomias
 
-Catálogo dos equipamentos institucionais para estomias urinárias e intestinais do Hospital Alemão Oswaldo Cruz (HAOC). Site estático feito com [Astro](https://astro.build).
+Catálogo de equipamentos para estomias urinárias e intestinais, elaborado por Nicole Silva Farias. Os códigos TASY e a padronização se referem ao Hospital Alemão Oswaldo Cruz (HAOC). Site estático feito com [Astro](https://astro.build).
 
 ## Páginas
 

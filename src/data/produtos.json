@@ -53,7 +53,7 @@
       "Compatível com bolsas New Image™ de duas peças (mesmo tamanho de flange)."
     ],
     "caracteristicas": [
-      "Barreira de pele (uso estendido) CeraPlus™, plana",
+      "Barreira de pele (uso estendido) CeraPlus™, convexa",
       "Sem borda adesiva",
       "Não produzida com látex de borracha natural; livre de ftalatos",
       "Não é necessário uso de Cavilon devido presença da Ceraplus (Ceramida – componente natural que ajuda a diminuir a perda de água transepidérmica da pele danificada ou corrompida)."
@@ -453,7 +453,7 @@
     "tamanho": "60mm",
     "recorte": null,
     "marca": "Coloplast",
-    "referencia": "13191",
+    "referencia": "46669/1698/17625",
     "tasy": "81621",
     "kit": null,
     "imagens": [
@@ -637,7 +637,7 @@
     "id": "bolsa-colostomia-drenavel-transp-recortavel-1197912",
     "categoria": "peca-unica",
     "nome": "Bolsa Colostomia Drenável Transp. Recortável",
-    "tipo": "Peça única intestinal",
+    "tipo": "Peça única intestinal plana",
     "indicacoes": [
       "Indicada para estomias intestinais (colostomia e ileostomia), para coleta e armazenamento de efluentes."
     ],
@@ -662,7 +662,7 @@
       "/produtos/bolsa-colostomia-drenavel-transp-recortavel-1197912-1.png"
     ],
     "componente": "peca-unica",
-    "base": null,
+    "base": "plana",
     "efluente": [
       "intestinal"
     ],
@@ -672,7 +672,7 @@
     "id": "bolsa-urostomia-active-837-anti-fluxo-64927",
     "categoria": "peca-unica",
     "nome": "Bolsa Urostomia Active 837 Anti-fluxo",
-    "tipo": "Peça única urinária",
+    "tipo": "Peça única urinária plana",
     "indicacoes": [
       "Indicada para coleta de efluentes urinários em pacientes com urostomia, ureterostomia ou nefrostomia."
     ],
@@ -696,7 +696,7 @@
       "/produtos/bolsa-urostomia-active-837-anti-fluxo-64927-1.png"
     ],
     "componente": "peca-unica",
-    "base": null,
+    "base": "plana",
     "efluente": [
       "urinaria"
     ],
@@ -764,7 +764,7 @@
   {
     "id": "filtro-gazes-ostomia-saida-pacote-c-10-unidades-0509",
     "categoria": "adjuvantes",
-    "nome": "Filtro gazes ostomia saída pacote c/10 unidades",
+    "nome": "Filtro gases ostomia saída pacote c/10 unidades",
     "marca": "Coloplast",
     "tipo": "Adjuvante",
     "indicacoes": [

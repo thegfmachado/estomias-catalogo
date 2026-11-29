@@ -1,0 +1,29 @@
+---
+// Ícone do site: placa (base adesiva) de estomia vista de frente, com flange,
+// guia de recorte tracejada e o orifício central. Anima ao passar o mouse no link pai.
+interface Props { tamanho?: number }
+const { tamanho = 40 } = Astro.props;
+---
+<svg class="logo" width={tamanho} height={tamanho} viewBox="0 0 48 48" aria-hidden="true">
+  <rect class="placa" x="3" y="3" width="42" height="42" rx="12" />
+  <circle class="flange" cx="24" cy="24" r="14" />
+  <circle class="recorte" cx="24" cy="24" r="9.5" />
+  <circle class="estoma" cx="24" cy="24" r="4.2" />
+</svg>
+
+<style>
+  .logo { display: block; flex: none; overflow: visible; }
+  .placa { fill: var(--accent); }
+  .flange { fill: none; stroke: #fff; stroke-width: 3.2; }
+  .recorte { fill: none; stroke: #fff; stroke-width: 1.6; stroke-dasharray: 2.6 2.4; opacity: .85; transform-origin: 24px 24px; }
+  .estoma { fill: #fff; transform-origin: 24px 24px; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .placa { transform-origin: 24px 24px; transition: transform .3s ease; }
+    :global(a:hover) > .logo .placa, :global(a:focus-visible) > .logo .placa { transform: scale(1.06) rotate(-4deg); }
+    :global(a:hover) > .logo .recorte, :global(a:focus-visible) > .logo .recorte { animation: girar 4s linear infinite; }
+    :global(a:hover) > .logo .estoma, :global(a:focus-visible) > .logo .estoma { animation: pulso 1.6s ease-in-out infinite; }
+    @keyframes girar { to { transform: rotate(360deg); } }
+    @keyframes pulso { 50% { transform: scale(1.18); } }
+  }
+</style>

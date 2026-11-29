@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { produtos, categorias, INSTITUICAO } from '../lib/produtos';
+import { produtos, categorias, INSTITUICAO, AUTORA } from '../lib/produtos';
 
 const qtd = (id: string) => produtos.filter((p) => p.categoria === id).length;
 const destaque = (id: string) => produtos.find((p) => p.categoria === id)!.imagens[0];
@@ -10,9 +10,9 @@ const flanges = [...new Set(produtos.map((p) => p.flange).filter(Boolean))].sort
   <section class="hero">
     <div class="container hero-in">
       <div>
-        <p class="sobre">{INSTITUICAO.sigla} · {INSTITUICAO.nome}</p>
-        <h1>Equipamentos institucionais para estomias urinárias e intestinais</h1>
-        <p class="lead">Consulte placas, bolsas e adjuvantes padronizados: indicação, características, tamanho de recorte, referência do fabricante e código TASY, com a compatibilidade entre placa e bolsa.</p>
+        <p class="sobre">Guia de equipamentos</p>
+        <h1>Equipamentos para estomias urinárias e intestinais</h1>
+        <p class="lead">Consulte placas, bolsas e adjuvantes: indicação, características, tamanho de recorte, referência do fabricante e código TASY, com a compatibilidade entre placa e bolsa.</p>
         <div class="acoes">
           <a class="btn" href="/catalogo">Abrir catálogo</a>
           <a class="btn secundario" href="/catalogo?v=tabela">Ver em tabela</a>
@@ -56,6 +56,13 @@ const flanges = [...new Set(produtos.map((p) => p.flange).filter(Boolean))].sort
     </div>
   </section>
 
+  <section class="container">
+    <aside class="aviso" aria-label="Sobre os códigos e a padronização">
+      <strong>Sobre os códigos TASY e a padronização</strong>
+      <p>Os equipamentos listados e os códigos TASY correspondem à padronização do <strong>{INSTITUICAO.nome} ({INSTITUICAO.sigla})</strong>. Em outras instituições, as indicações e características continuam válidas como referência, mas confira os códigos e a disponibilidade locais.</p>
+    </aside>
+  </section>
+
   <section class="container como">
     <h2>Como consultar</h2>
     <ol>
@@ -64,6 +71,18 @@ const flanges = [...new Set(produtos.map((p) => p.flange).filter(Boolean))].sort
       <li><strong>Escolha a visualização:</strong> tabela completa, como no documento original, ou cards com foto.</li>
       <li><strong>Abra o produto</strong> para ver as placas e bolsas compatíveis no sistema de duas peças.</li>
     </ol>
+  </section>
+
+  <section class="container">
+    <div class="autora">
+      <img class="avatar" src={AUTORA.foto} alt={`Foto de ${AUTORA.nome}`} width="96" height="96" loading="lazy" />
+      <div>
+        <p class="rotulo">Autoria</p>
+        <p class="nome">{AUTORA.nome}</p>
+        <p>Este material foi elaborado por {AUTORA.nome.split(' ')[0]}. Sugestões, correções ou elogios são bem-vindos: entre em contato com ela.</p>
+        <a class="btn secundario" href={AUTORA.linkedin} target="_blank" rel="noopener">Falar com {AUTORA.nome.split(' ')[0]} no LinkedIn</a>
+      </div>
+    </div>
   </section>
 </Base>
 
@@ -77,12 +96,20 @@ const flanges = [...new Set(produtos.map((p) => p.flange).filter(Boolean))].sort
   .ilustra { width: 100%; max-width: 340px; justify-self: center; }
   h2 { margin: 48px 0 16px; }
   .cats { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
-  .cat { display: grid; grid-template-columns: 96px 1fr; gap: 16px; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); text-decoration: none; color: inherit; transition: border-color .15s; }
+  .cat { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 16px; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); text-decoration: none; color: inherit; transition: border-color .15s; }
   .cat:hover { border-color: var(--accent); }
   .cat h3 { margin: 0 0 6px; font-size: 1.05rem; }
   .cat p { margin: 0 0 10px; color: var(--muted); font-size: .9rem; }
+  .aviso { margin-top: 40px; padding: 16px 20px; border-left: 4px solid var(--accent); background: var(--surface); border-radius: 0 var(--radius) var(--radius) 0; }
+  .aviso p { margin: 6px 0 0; color: var(--muted); max-width: 80ch; }
   .como ol { padding-left: 1.2em; max-width: 75ch; }
   .como li + li { margin-top: 8px; }
+  .autora { display: grid; grid-template-columns: 96px 1fr; gap: 20px; align-items: start; margin-top: 48px; padding: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+  .autora p { margin: 0 0 12px; color: var(--muted); max-width: 60ch; }
+  .autora .rotulo { margin: 0; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
+  .autora .nome { margin: 2px 0 8px; font-size: 1.25rem; font-weight: 700; color: var(--text); }
+  .avatar { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; object-position: center 20%; border: 3px solid var(--accent-soft); }
+  @media (max-width: 520px) { .autora { grid-template-columns: 1fr; } }
   @media (max-width: 760px) {
     .hero-in { grid-template-columns: 1fr; }
     .ilustra { max-width: 220px; order: -1; }
