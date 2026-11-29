@@ -85,7 +85,7 @@ FACETS=[('placa','plana',IU,70),('placa','convexa',IU,70),('bolsa',None,I,70),
  ('placa','concava',I,70),('bolsa',None,I,70),('placa','plana',IU,60),('placa','convexa',IU,60),
  ('bolsa',None,I,60),('placa','convexa',U,50),
  ('peca-unica','plana',I,None),('peca-unica','plana',I,None),('peca-unica','convexa',U,None),
- ('peca-unica',None,I,None),('peca-unica',None,U,None)]+[('adjuvante',None,[],None)]*7
+ ('peca-unica','plana',I,None),('peca-unica','plana',U,None)]+[('adjuvante',None,[],None)]*7
 assert len(FACETS)==len(items),(len(FACETS),len(items))
 LBL={'placa':'Placa','bolsa':'Bolsa','peca-unica':'Peça única','adjuvante':'Adjuvante'}
 BLBL={'plana':'plana','convexa':'convexa','concava':'côncava'}

@@ -1,10 +1,11 @@
 ---
 import '../styles/global.css';
-import { INSTITUICAO } from '../lib/produtos';
+import { INSTITUICAO, AUTORA } from '../lib/produtos';
+import Logo from '../components/Logo.astro';
 
 interface Props { titulo?: string; descricao?: string }
-const { titulo, descricao = `Catálogo de equipamentos institucionais para estomias urinárias e intestinais do ${INSTITUICAO.nome} (${INSTITUICAO.sigla}).` } = Astro.props;
-const tituloCompleto = titulo ? `${titulo} · Estomias ${INSTITUICAO.sigla}` : `Equipamentos para Estomias · ${INSTITUICAO.sigla}`;
+const { titulo, descricao = 'Guia de equipamentos para estomias urinárias e intestinais: placas, bolsas e adjuvantes, com indicação, características e compatibilidade.' } = Astro.props;
+const tituloCompleto = titulo ? `${titulo} · Guia de Estomias` : 'Guia de Equipamentos para Estomias';
 const atual = Astro.url.pathname;
 ---
 <!doctype html>
@@ -23,10 +24,10 @@ const atual = Astro.url.pathname;
     <header class="topo">
       <div class="container topo-in">
         <a class="marca-site" href="/">
-          <span class="sigla">{INSTITUICAO.sigla}</span>
+          <Logo />
           <span class="nome-site">
             <strong>Estomias</strong>
-            <small>{INSTITUICAO.nome}</small>
+            <small>Guia de equipamentos</small>
           </span>
         </a>
         <nav>
@@ -38,8 +39,9 @@ const atual = Astro.url.pathname;
     <main><slot /></main>
     <footer class="rodape">
       <div class="container">
-        <p><strong>Material institucional do {INSTITUICAO.nome} ({INSTITUICAO.sigla}).</strong>
-          Conteúdo de consulta sobre os equipamentos padronizados para estomias urinárias e intestinais. Não substitui a avaliação de um profissional de saúde.</p>
+        <p class="autoria">Material elaborado por <strong>{AUTORA.nome}</strong>. Sugestões ou elogios? Fale com ela pelo <a href={AUTORA.linkedin} target="_blank" rel="noopener">LinkedIn</a>.</p>
+        <p>Conteúdo de consulta sobre equipamentos para estomias urinárias e intestinais. Não substitui a avaliação de um profissional de saúde.
+          Os códigos TASY e a padronização se referem ao {INSTITUICAO.nome} ({INSTITUICAO.sigla}).</p>
         <p>Marcas e imagens de produtos pertencem aos respectivos fabricantes. Última atualização: {INSTITUICAO.atualizacao}.</p>
       </div>
     </footer>
@@ -50,14 +52,15 @@ const atual = Astro.url.pathname;
   .topo { background: var(--surface); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; }
   .topo-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; }
   .marca-site { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); }
-  .sigla { background: var(--accent); color: var(--accent-text); font-weight: 700; letter-spacing: .04em; padding: 6px 9px; border-radius: 8px; font-size: .9rem; }
   .nome-site { display: flex; flex-direction: column; line-height: 1.15; }
+  .nome-site strong { font-size: 1.05rem; }
   .nome-site small { color: var(--muted); font-size: .78rem; }
   nav { display: flex; gap: 4px; }
   nav a { padding: 8px 12px; border-radius: 8px; text-decoration: none; color: var(--muted); font-weight: 600; }
   nav a[aria-current='page'] { color: var(--accent); background: var(--accent-soft); }
   .rodape { margin-top: 64px; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; padding: 24px 0 40px; }
   .rodape p { margin: 0 0 8px; max-width: 75ch; }
+  .rodape .autoria { color: var(--text); font-size: .95rem; margin-bottom: 14px; }
   @media (max-width: 520px) { .nome-site small { display: none; } }
   @media print {
     .topo { position: static; }

@@ -30,6 +30,12 @@ export const INSTITUICAO = {
   atualizacao: 'novembro de 2026',
 };
 
+export const AUTORA = {
+  nome: 'Nicole Silva Farias',
+  linkedin: 'https://www.linkedin.com/in/nicole-silva-farias-4066061b6',
+  foto: '/nicole.jpg',
+};
+
 export const categorias: { id: Categoria; titulo: string; resumo: string }[] = [
   {
     id: 'duas-pecas',

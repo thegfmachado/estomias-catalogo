@@ -13,7 +13,7 @@ const fatos = [
   ['Área de recorte', p.recorte],
   ['Marca', p.marca],
   ['Referência', p.referencia],
-  ['Código TASY', p.tasy],
+  ['Código TASY (HAOC)', p.tasy],
 ].filter(([, v]) => v) as [string, string][];
 const tituloComp = p.componente === 'bolsa' ? 'Placas compatíveis' : 'Bolsas compatíveis';
 ---
@@ -79,8 +79,8 @@ const tituloComp = p.componente === 'bolsa' ? 'Placas compatíveis' : 'Bolsas co
   .trilha a { color: var(--muted); }
   .produto { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 40px; align-items: start; }
   .galeria { display: grid; gap: 12px; }
-  .galeria.n2 { grid-template-columns: 1fr 1fr; }
-  .galeria .foto { padding: 8%; }
+  .galeria.n2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .galeria .foto { --respiro: 8%; }
   h1 { font-size: clamp(1.4rem, 3vw, 2rem); margin: 12px 0 20px; }
   .selos { display: flex; gap: 6px; flex-wrap: wrap; }
   .fatos { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; margin: 0; }
@@ -93,12 +93,12 @@ const tituloComp = p.componente === 'bolsa' ? 'Placas compatíveis' : 'Bolsas co
   .mini:hover { border-color: var(--accent); }
   .mini.sem { grid-template-columns: 1fr; background: var(--warn-soft); }
   .mini small { display: block; color: var(--muted); font-size: .78rem; }
-  .mini .foto { padding: 6px; }
+  .mini .foto { --respiro: 8%; }
   .textos { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 16px; }
   .textos section { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 4px 24px 20px; }
   .voltar { margin-top: 32px; }
   @media (max-width: 760px) {
-    .produto, .textos { grid-template-columns: 1fr; gap: 16px; }
+    .produto, .textos { grid-template-columns: minmax(0, 1fr); gap: 16px; }
     .galeria { max-width: 420px; }
   }
 </style>
